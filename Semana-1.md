@@ -1,2 +1,3 @@
-- Epicas y Feature: Ingrese al Siguiente Link Para Visualizar las epicas y feature 
-- Acta de contitucion: Ingrese al Siguiente Link Para Visualizar Acta de constitución
+- Semana 1
+  - Epicas y Feature: Ingrese al Siguiente Link Para Visualizar las epicas y feature 
+  - Acta de contitucion: Ingrese al Siguiente Link Para Visualizar Acta de constitución
