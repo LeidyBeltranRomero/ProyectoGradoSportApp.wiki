@@ -1,4 +1,4 @@
-## Integrantes
+Integrantes del Equipo
 
 | Nombre| email|Roles
 | --- | --- |---|
