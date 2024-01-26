@@ -1,4 +1,4 @@
 - Semana 1
-  - ***Epicas y Feature:*** Ingrese al Siguiente Link Para Visualizar las epicas y feature 
-  - ***Acta de contitución:*** Ingrese al Siguiente Link Para Visualizar Acta de constitución
-  - ***Video Voicethread:*** Ingrese al Siguiente Link Para Visualizar el video
+  - ***Epicas y Feature:*** Ingrese al Siguiente Link Para visualizar las epicas y feature 
+  - ***Acta de contitución:*** Ingrese al Siguiente Link Para visualizar acta de constitución
+  - ***Video Voicethread:*** Ingrese al Siguiente Link Para visualizar el video
