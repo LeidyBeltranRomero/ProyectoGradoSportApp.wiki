@@ -1,4 +1,4 @@
-- Semana 1
+- Entrega
   - ***Epicas y Feature:*** Ingrese al siguiente link para visualizar las epicas y feature.
   - ***Acta de constitución:*** Ingrese al siguiente link para visualizar acta de constitución.
   - ***Video Voicethread:*** Ingrese al siguiente link para visualizar el video.
