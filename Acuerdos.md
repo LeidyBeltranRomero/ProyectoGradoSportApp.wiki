@@ -7,7 +7,7 @@ NUMERAL| CATEGORÍA | COMPROMISO | RESPONSABLE|
 4 | Puntualidad | La reunión del equipo comenzará puntualmente a la hora acordada, por lo tanto, se espera que los miembros del equipo se conecten con antelación.| Todos los integrantes
 5 | Colaboración | La colaboración constituye un elemento fundamental en el trabajo en equipo, por lo que se espera un compromiso total de cada integrante. Esto implica estar completamente dispuestos a orientar y ayudar en la resolución de dudas, tanto a nivel grupal como individual. | Todos los integrantes
 
-## Metodología Scrum
+Metodología Scrum
 
 
 
