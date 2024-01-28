@@ -1,4 +1,4 @@
 - Entrega
-  - ***Epicas y Feature:*** Ingrese al siguiente link para visualizar las epicas y feature.
+  - ***Epicas y Feature:*** Ingrese [Link](https://uniandes-ltbeltranr1.atlassian.net/browse/GRAD-2) para visualizar las epicas y feature.
   - ***Acta de constitución:*** Ingrese al siguiente link para visualizar acta de constitución.
   - ***Video Voicethread:*** Ingrese al siguiente link para visualizar el video.
