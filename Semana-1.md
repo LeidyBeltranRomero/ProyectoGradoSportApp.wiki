@@ -1,4 +1,4 @@
 - Entrega
   - ***Epicas y Feature:*** Ingrese [Link](https://uniandes-ltbeltranr1.atlassian.net/browse/GRAD-2) para visualizar las epicas y feature.
-  - ***Acta de constitución:*** Ingrese al siguiente link para visualizar acta de constitución.
+  - ***Acta de constitución:*** Ingrese al siguiente [link](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/ActaConstituci%C3%B3n.docx?d=w4ba78daf4c8c4a52a7222c7719733238&csf=1&web=1&e=o5yAkL) para visualizar acta de constitución.
   - ***Video Voicethread:*** Ingrese al siguiente link para visualizar el video.
