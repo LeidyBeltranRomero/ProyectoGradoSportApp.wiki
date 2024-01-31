@@ -24,3 +24,4 @@
 3. Uso de base de datos postgres para la persistencia de datos.
 4. Uso de framework Angular para el desarrollo de la aplicación web.
 5. Uso de AndroiStudio para la construcción de la app móvil. Solo compatible con sistema operativo Android.
+6. El sistema debe poder integrarse con otras aplicaciones de registros deportivos como strava o trainingpeaks, para el envío o lectura de información.
