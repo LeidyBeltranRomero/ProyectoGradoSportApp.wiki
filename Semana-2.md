@@ -25,3 +25,12 @@
 4. Uso de framework Angular para el desarrollo de la aplicación web.
 5. Uso de AndroiStudio para la construcción de la app móvil. Solo compatible con sistema operativo Android.
 6. El sistema debe poder integrarse con otras aplicaciones de registros deportivos como strava o trainingpeaks, para el envío o lectura de información.
+
+### Se definen al menos 2 requisitos de calidad
+Atributo de Calidad​ | En qué situación es importante este atributo de calidad​
+-- | --
+Latencia​ | Avisos de eventos en el lugar donde se esta realizando la actividad deportiva (Seguridad, eventos naturales) se deben informar en menos de 5 segundos.
+Latencia​ | Verificación de parámetros de salud durante le ejercicio debe poder enviarse cada 5 segundos.
+Latencia​ | Recordatorio de ingesta de líquidos y comida según perfil de ejercicio y consumo de calorías. se deben generar en menos de 3 segundos.
+Escalabilidad​ | Aumentar el número de alarmas procesadas por unidad de tiempo cuando se presenten situaciones de emergencia​
+Facilidad de modificación​ | Incorporar nuevos tipos de dispositivos y nuevas señales provenientes de las viviendas ​
