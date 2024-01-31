@@ -32,5 +32,5 @@ Atributo de Calidad​ | En qué situación es importante este atributo de calid
 Latencia​ | Avisos de eventos en el lugar donde se esta realizando la actividad deportiva (Seguridad, eventos naturales) se deben informar en menos de 5 segundos.
 Latencia​ | Verificación de parámetros de salud durante le ejercicio debe poder enviarse cada 5 segundos.
 Latencia​ | Recordatorio de ingesta de líquidos y comida según perfil de ejercicio y consumo de calorías. se deben generar en menos de 3 segundos.
-Escalabilidad​ | Aumentar el número de alarmas procesadas por unidad de tiempo cuando se presenten situaciones de emergencia​
+Escalabilidad​ | Cuando ocurren eventos masivos, como competencias o salidas deportivas, el registro de usuarios puede darse en grandes volúmenes, se debe seguir respondiendo en el tiempo establecido, hasta con 1000 registros simultáneos
 Facilidad de modificación​ | Incorporar nuevos tipos de dispositivos y nuevas señales provenientes de las viviendas ​
