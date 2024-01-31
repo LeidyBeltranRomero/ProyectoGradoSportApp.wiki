@@ -7,5 +7,7 @@
    ### Se definen al menos 2 objetivos
 1. Posicionarse como un jugador principal en el segmento de las aplicaciones de salud y bienestar basadas en el deporte y   la buena alimentación de sus usuarios a usuarios latinoamericanos.
 
-2. Realizar recomendaciones sobre planes deportivos y alimenticios de acuerdo a país de residencia, condiciones fisiológicas y deporte de preferencia.    
+2. Realizar recomendaciones sobre planes deportivos y alimenticios de acuerdo a país de residencia, condiciones fisiológicas y deporte de preferencia.   
+
+3. Ofrecer servicios complementarios a los usuarios con el apoyo de terceros. 
 
