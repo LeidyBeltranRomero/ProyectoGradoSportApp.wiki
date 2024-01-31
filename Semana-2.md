@@ -15,4 +15,5 @@
 1. Se tiene presupuestado 8 semanas y 4 personas para diseñar la arquitectura de este sistema, incluidas pruebas de concepto y experimentos de arquitectura.
 2. Se tiene presupuestado 8 semanas y 4 personas para desarrollar la primera versión de la aplicación.
 3. El entorno del sistema debe contar con una aplicación web y una aplicación móvil.
-5. 
+5. Toda la información de un usuario debe estar protegida contra modificaciones no autorizadas (integridad) o consulta de datos personales y médicos (confidencialidad) por personas no autorizadas para ello.
+6. Se debe garantizar en todo momento que no haya suplantación de SportApp o de un usuario( Spoofing).
