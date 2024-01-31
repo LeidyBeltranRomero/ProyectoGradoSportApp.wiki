@@ -17,3 +17,10 @@
 3. El entorno del sistema debe contar con una aplicación web y una aplicación móvil.
 5. Toda la información de un usuario debe estar protegida contra modificaciones no autorizadas (integridad) o consulta de datos personales y médicos (confidencialidad) por personas no autorizadas para ello.
 6. Se debe garantizar en todo momento que no haya suplantación de SportApp o de un usuario( Spoofing).
+
+### Se definen al menos 2 restricciones de tecnología
+1. Los servicios que soportan la aplicación web y móvil deben estar desplegados en un entorno en la nube (AWS).
+2. Uso de python como lenguaje de programación de los servicios backend.
+3. Uso de base de datos postgres para la persistencia de datos.
+4. Uso de framework Angular para el desarrollo de la aplicación web.
+5. Uso de AndroiStudio para la construcción de la app móvil. Solo compatible con sistema operativo Android.
