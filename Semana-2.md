@@ -35,3 +35,5 @@ Latencia​ | Recordatorio de ingesta de líquidos y comida según perfil de eje
 Escalabilidad​ | Cuando ocurren eventos masivos, como competencias o salidas deportivas, el registro de usuarios puede darse en grandes volúmenes, se debe seguir respondiendo en el tiempo establecido, hasta con 1000 registros simultáneos
 Escalabilidad​ | En caso de eventos masivos, por ejemplo travesías de ciclo montañismo, medias maratones o maratones, es necesario que se puedan monitorear y notificar alertas y cambios a los participantes en el mismo tiempo y hasta con 1000 usuarios simultáneos
 Facilidad de modificación​ | En principio SportApp está orientada a ciclismo y atletismo, pero se pueden ir agregando nuevos deportes y con ello nuevos servicios, productos y socios de negocios, sin que ellos implique más de 20 horas/hombre de desarrollo.
+
+### Se definen el backlog de arquitectura
