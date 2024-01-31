@@ -12,3 +12,7 @@
 3. Ofrecer servicios complementarios a los usuarios con el apoyo de terceros. 
 
 ### Se definen al menos 2 restricciones de negocio
+1. Se tiene presupuestado 8 semanas y 4 personas para diseñar la arquitectura de este sistema, incluidas pruebas de concepto y experimentos de arquitectura.
+2. Se tiene presupuestado 8 semanas y 4 personas para desarrollar la primera versión de la aplicación.
+3. El entorno del sistema debe contar con una aplicación web y una aplicación móvil.
+5. 
