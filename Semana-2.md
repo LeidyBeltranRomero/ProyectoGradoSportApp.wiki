@@ -37,3 +37,4 @@ Escalabilidad​ | En caso de eventos masivos, por ejemplo travesías de ciclo m
 Facilidad de modificación​ | En principio SportApp está orientada a ciclismo y atletismo, pero se pueden ir agregando nuevos deportes y con ello nuevos servicios, productos y socios de negocios, sin que ellos implique más de 20 horas/hombre de desarrollo.
 
 ### Se definen el backlog de arquitectura
+Tablero Jira [Backlog Arquitectura](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/BA/boards/4/backlog?selectedIssue=BA-1&atlOrigin=eyJpIjoiNWJkMTZjMzE0NjU2NGY5N2JlYWYwMjJiNWY0YjY5NTEiLCJwIjoiaiJ9)
