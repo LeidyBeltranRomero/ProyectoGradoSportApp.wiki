@@ -38,3 +38,13 @@ Facilidad de modificación​ | En principio SportApp está orientada a ciclismo
 
 ### Se definen el backlog de arquitectura
 Tablero Jira [Backlog Arquitectura](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/BA/boards/4/backlog?selectedIssue=BA-1&atlOrigin=eyJpIjoiNWJkMTZjMzE0NjU2NGY5N2JlYWYwMjJiNWY0YjY5NTEiLCJwIjoiaiJ9)
+
+# 3. Documento de estrategia de pruebas
+### El documento incluye componentes a probar
+### El documento incluye alcance de las pruebas (unitarias, módulo, integrales)
+### El documento incluye tipos de pruebas (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización) 
+
+# 4. Visión de arquitectura
+# 5. Board del proyecto
+# 6. Showcase
+
