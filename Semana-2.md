@@ -1,8 +1,7 @@
 # Semana 2
 
 ## 1. Documento del alcance
-### EDT (Estructura de División del Trabajo) en formato árbol.
-### EDT (Estructura de División del Trabajo) en formato tabular.
+### EDT en formato árbol y formato tabular. [Link ](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%202/EDT.docx?d=wd397923225254f5a884c4ac0ebc1b6f6&csf=1&web=1&e=bLy8Zy) 
 ## 2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)
 ### Se definen al menos 2 objetivos
 1. Posicionarse como un jugador principal en el segmento de las aplicaciones de salud y bienestar basadas en el deporte y   la buena alimentación de sus usuarios a usuarios latinoamericanos.
