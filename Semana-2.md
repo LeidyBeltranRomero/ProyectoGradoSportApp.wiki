@@ -2,7 +2,7 @@
 
 ## 1. Documento del alcance
 ### EDT en formato árbol y formato tabular. 
-[Documentación EDT](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%202/EDT.docx?d=wd397923225254f5a884c4ac0ebc1b6f6&csf=1&web=1&e=bLy8Zy) 
+[Documento EDT](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%202/EDT.docx?d=wd397923225254f5a884c4ac0ebc1b6f6&csf=1&web=1&e=bLy8Zy) 
 ## 2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida (DevOps, Jira)
 ### Se definen al menos 2 objetivos
 1. Posicionarse como un jugador principal en el segmento de las aplicaciones de salud y bienestar basadas en el deporte y   la buena alimentación de sus usuarios a usuarios latinoamericanos.
@@ -43,7 +43,7 @@ Tablero Jira [Backlog Arquitectura](https://uniandes-ltbeltranr1.atlassian.net/j
 ### El documento incluye componentes a probar
 ### El documento incluye alcance de las pruebas (unitarias, módulo, integrales)
 ### El documento incluye tipos de pruebas (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización) 
-[Documentación Estrategia Prueba](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%202/estrategia-pruebas.docx?d=w7793df75c5ea49a4a0e2693138142790&csf=1&web=1&e=AzwQyc)
+[Documento Estrategia Prueba](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%202/estrategia-pruebas.docx?d=w7793df75c5ea49a4a0e2693138142790&csf=1&web=1&e=AzwQyc)
 
 # 4. Visión de arquitectura
 [Documento Visión](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%202/Visi%C3%B3n%20de%20Arquitectura.pptx?d=wae06613aaae2447da3368bafe6e1a2d8&csf=1&web=1&e=a4sAmw)
