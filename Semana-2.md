@@ -51,4 +51,4 @@ Tablero Jira [Backlog Arquitectura](https://uniandes-ltbeltranr1.atlassian.net/j
 # 5. Board del proyecto
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 # 6. Showcase
-
+[Video](https://uniandes.voicethread.com/share/26417832/)
