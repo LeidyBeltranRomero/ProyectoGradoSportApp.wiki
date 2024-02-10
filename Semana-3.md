@@ -5,6 +5,7 @@
 
 ## 2. Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada.
 ### Se incluyen las historias de usuario web y móvil para el proyecto
+[Historias de usuario](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?issueParent=0%2C10000%2C10018%2C10001%2C10026&atlOrigin=eyJpIjoiOWI3ZWY2ZjBhNzM3NGEyZDgyYzNmNzViNDVmNzhjMzUiLCJwIjoiaiJ9)
 ### Se detallan las historias de arquitectura
 [Backlog Arquitectura](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/BA/boards/4/backlog)
 En estos se encuentran en orden de priorización.
