@@ -24,6 +24,7 @@
 ### Se define el framework para el componente móvil, alineado con test e internacionalización
 1. **ITDROID:** Herramienta para la detección de malas prácticas de internacionalización (i18n) en Android creado por The Sofware Design Lab de la Universidad de los Andes.
 ### Se define el ambiente cloud para backend, herramientas para test
+1. **** Para el despliegue del proyecto se planea usar los servicios de AWS y se van a realizar pruebas de rendimiento de los servicios con la herramienta JMeter, herramienta de prueba de carga de código abierto que permite simular un gran volumen de usuarios para medir el rendimiento y la estabilidad de una aplicación o servidor. 
 ## 5. Plan de trabajo y tablero
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 ## 6. Showcase
