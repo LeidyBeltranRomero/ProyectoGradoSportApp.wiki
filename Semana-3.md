@@ -22,6 +22,7 @@
 1. **Angular-Testing-i18N:** '@angular/localize/testing' proporciona herramientas específicas para realizar pruebas de internacionalización en aplicaciones Angular, lo que ayuda a garantizar la calidad y la funcionalidad de la internacionalización implementada en la aplicación.
 
 ### Se define el framework para el componente móvil, alineado con test e internacionalización
+1. **ITDROID:** Herramienta para la detección de malas prácticas de internacionalización (i18n) en Android creado por The Sofware Design Lab de la Universidad de los Andes.
 ### Se define el ambiente cloud para backend, herramientas para test
 ## 5. Plan de trabajo y tablero
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
