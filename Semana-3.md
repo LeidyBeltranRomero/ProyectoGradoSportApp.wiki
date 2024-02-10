@@ -13,6 +13,9 @@
 ### El documento incluye tipos de pruebas (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización)
 ## 4. Definición de frameworks y ambientes
 ### Se define el framework para pruebas
+* **Cypress:** es un marco de pruebas de código abierto diseñado principalmente para probar aplicaciones web modernas. Ofrece una API limpia y simple para interactuar con elementos de la interfaz de usuario y realizar pruebas automatizadas en navegadores web. S usara especialmente en pruebas end to end  en la aplicación movíl.
+
+
 ### Se define el| framework para el componente web, alineado con test e internacionalización
 ### Se define el framework para el componente móvil, alineado con test e internacionalización
 ### Se define el ambiente cloud para backend, herramientas para test
