@@ -17,4 +17,5 @@
 ### Se define el framework para el componente móvil, alineado con test e internacionalización
 ### Se define el ambiente cloud para backend, herramientas para test
 ## 5. Plan de trabajo y tablero
+[Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 ## 6. Showcase
