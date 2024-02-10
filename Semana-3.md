@@ -16,6 +16,7 @@ En estos se encuentran en orden de priorización.
 ### El documento incluye componentes a probar
 ### El documento incluye alcance de las pruebas
 ### El documento incluye tipos de pruebas (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización)
+[Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ssa_lozanolo_uniandes_edu_co/EXXfk3fqxaRJoOJpMTgUJ5ABNkxeZ7cp_s7bZItBybp2gg?e=hqDlXu)
 ## 4. Definición de frameworks y ambientes
 ### Se define el framework para pruebas
 1. **Cypress:** es un marco de pruebas de código abierto diseñado principalmente para probar aplicaciones web modernas. Ofrece una API limpia y simple para interactuar con elementos de la interfaz de usuario y realizar pruebas automatizadas en navegadores web. S usara especialmente en pruebas end to end  en la aplicación móvil.
