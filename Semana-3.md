@@ -12,6 +12,7 @@ En estos se encuentran en orden de priorización.
 ### Se realiza la priorización de las historias según la importancia
 ### Se define la capacidad del grupo en términos de puntos de historia por semana
 
+
 ## 3. Documento de estrategia de pruebas
 ### El documento incluye componentes a probar
 ### El documento incluye alcance de las pruebas
