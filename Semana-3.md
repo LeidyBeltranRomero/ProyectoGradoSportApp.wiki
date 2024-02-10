@@ -17,7 +17,7 @@
 
 2. **Jasmine y karma:** Angular proporciona Jasmine integrado de manera predeterminada para facilitar la escritura y ejecución de pruebas unitarias para componentes, servicios, directivas, entre otros elementos de una aplicación Angular. Además de Jasmine, Angular también utiliza Karma como su corredor de pruebas predeterminado para ejecutar las pruebas unitarias en un navegador real o en un entorno de prueba simulado.
 
-3. ****
+3. **Angular-Testing-i18N:** '@angular/localize/testing' proporciona herramientas específicas para realizar pruebas de internacionalización en aplicaciones Angular, lo que ayuda a garantizar la calidad y la funcionalidad de la internacionalización implementada en la aplicación.
 
 ### Se define el| framework para el componente web, alineado con test e internacionalización
 ### Se define el framework para el componente móvil, alineado con test e internacionalización
