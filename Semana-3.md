@@ -13,8 +13,11 @@
 ### El documento incluye tipos de pruebas (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización)
 ## 4. Definición de frameworks y ambientes
 ### Se define el framework para pruebas
-* **Cypress:** es un marco de pruebas de código abierto diseñado principalmente para probar aplicaciones web modernas. Ofrece una API limpia y simple para interactuar con elementos de la interfaz de usuario y realizar pruebas automatizadas en navegadores web. S usara especialmente en pruebas end to end  en la aplicación movíl.
+1. **Cypress:** es un marco de pruebas de código abierto diseñado principalmente para probar aplicaciones web modernas. Ofrece una API limpia y simple para interactuar con elementos de la interfaz de usuario y realizar pruebas automatizadas en navegadores web. S usara especialmente en pruebas end to end  en la aplicación móvil.
 
+2. **Jasmine y karma:** Angular proporciona Jasmine integrado de manera predeterminada para facilitar la escritura y ejecución de pruebas unitarias para componentes, servicios, directivas, entre otros elementos de una aplicación Angular. Además de Jasmine, Angular también utiliza Karma como su corredor de pruebas predeterminado para ejecutar las pruebas unitarias en un navegador real o en un entorno de prueba simulado.
+
+3. ****
 
 ### Se define el| framework para el componente web, alineado con test e internacionalización
 ### Se define el framework para el componente móvil, alineado con test e internacionalización
