@@ -8,11 +8,11 @@
 [Historias de usuario](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?issueParent=0%2C10000%2C10018%2C10001%2C10026&atlOrigin=eyJpIjoiOWI3ZWY2ZjBhNzM3NGEyZDgyYzNmNzViNDVmNzhjMzUiLCJwIjoiaiJ9)
 ### Se detallan las historias de arquitectura
 [Backlog Arquitectura](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/BA/boards/4/backlog)
-En estos se encuentran en orden de priorización.
+ En estos se encuentran en orden de priorización.
 ### Se realiza la priorización de las historias según la importancia
+La priorización se encuentra en el tablero de historias de usuario en jira.
 ### Se define la capacidad del grupo en términos de puntos de historia por semana
-
-
+[Calculo de velocidad](https://uniandes-my.sharepoint.com/:x:/g/personal/ssa_lozanolo_uniandes_edu_co/ET8IdYtCJhhDsEUUFIJyK2YBYWsxhFnqViSOaoSIoCkX8w?e=Z0zhzI)
 ## 3. Documento de estrategia de pruebas
 ### El documento incluye componentes a probar
 ### El documento incluye alcance de las pruebas
