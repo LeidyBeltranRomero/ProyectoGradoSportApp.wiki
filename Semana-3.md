@@ -38,3 +38,4 @@ La priorización se encuentra en el tablero de historias de usuario en jira.
 ## 5. Plan de trabajo y tablero
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 ## 6. Showcase
+[Video](https://uniandes.voicethread.com/share/26783366/)
