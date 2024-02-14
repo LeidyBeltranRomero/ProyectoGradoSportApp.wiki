@@ -12,6 +12,6 @@
 
 ## 3. Plan de trabajo y tablero 
 * Actualización del plan de trabajo y tablero 
-
+[Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 
 ## 4. Video con evidencias
