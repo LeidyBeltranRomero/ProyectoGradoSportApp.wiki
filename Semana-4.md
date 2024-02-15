@@ -4,9 +4,6 @@
 * Vista de despliegue
 * Vista de información
 
-2. Diseño detallado de arquitectura 
-3. Diseño del experimento de arquitectura
-
 ## 2. Refinamiento estrategia de pruebas
 
 
