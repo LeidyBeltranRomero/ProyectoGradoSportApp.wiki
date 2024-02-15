@@ -1,5 +1,4 @@
 ## 1. Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento
-1.  Modelos de arquitectura
 * Vista Funcional
 * Vista de despliegue
 * Vista de información
