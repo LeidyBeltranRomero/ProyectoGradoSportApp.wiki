@@ -15,3 +15,4 @@
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 
 ## 4. Video con evidencias
+[Link](https://uniandes.voicethread.com/share/27043890/)
