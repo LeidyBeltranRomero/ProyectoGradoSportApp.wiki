@@ -1,11 +1,27 @@
-## 1. Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento
-* Vista Funcional
-* Vista de despliegue
-* Vista de información
 
-[Modelos de Arquitectura](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BB2D4DBDA-C2E2-4F1D-AEDE-B8FEF5A996EE%7D&file=Modelo_Dise%C3%B1o_Arquitectura_guia.pptx&action=edit&mobileredirect=true)
+## 1. Documento de arquitectura refinado y detallado 
+* Se incluye la vista funcional con los modelos de componentes, flujo de control y conectores con responsabilidades definidas.
+* Se incluye la vista de despliegue con los modelos de componentes y asignación de componentes y conectores a nodos de ejecución.
+* Se incluye la vista de información con los modelos de datos, flujos de control, estructuras de datos y estrategia de replicación.
+* Se incluyen los patrones de diseño detallado con el razonamiento para la selección de dichos patrones y su relación con los ASRs del proyecto.
 
-[Experimento](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B84C361C4-4563-4B67-9F7F-4C38FD4539AE%7D&file=Dise%C3%B1oExperimento-Final.pptx&action=edit&mobileredirect=true)
+## 2. Diseño final de los experimentos que permitan validar o refutar las hipótesis de diseño
+* Se incluye el diseño final de los experimentos con la siguiente información sobre cada uno de ellos: propósito, respuesta esperada, interpretación de los resultados, tecnologías y esfuerzos asociados
 
-## 2. Refinamiento estrategia de pruebas
-[Estrategia de prueba](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B6A65E898-E62A-493D-B73D-42D247C01E3F%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
+## 3. Se incluye el documento con la versión 3 de la estrategia de pruebas
+
+## 4. Plan de trabajo y tablero. Se evidencia actualización del plan de trabajo y tablero en la plataforma seleccionada por el equipo (Azure DevOps, Jira, Otro)
+
+## 5. Se entrega video con evidencias
+
+
+
+
+
+
+
+
+
+
+
+
