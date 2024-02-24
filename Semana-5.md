@@ -11,9 +11,9 @@
 
 [Diseño Experimento](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%205/Dise%C3%B1oExperimento-Final.pptx?d=wfca471c6299f4d2fa43d2c6906c35256&csf=1&web=1&e=R8LdfT)
 ## 3. Se incluye el documento con la versión 3 de la estrategia de pruebas
-
+[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%205/estrategia-pruebas.docx?d=wa60b2ccb1f484e14932b4d889ddaeaec&csf=1&web=1&e=RTuhrL)
 ## 4. Plan de trabajo y tablero. Se evidencia actualización del plan de trabajo y tablero en la plataforma seleccionada por el equipo (Azure DevOps, Jira, Otro)
-
+[Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8)
 ## 5. Se entrega video con evidencias
 
 
