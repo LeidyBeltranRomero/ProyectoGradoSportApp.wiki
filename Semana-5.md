@@ -9,6 +9,7 @@
 ## 2. Diseño final de los experimentos que permitan validar o refutar las hipótesis de diseño
 * Se incluye el diseño final de los experimentos con la siguiente información sobre cada uno de ellos: propósito, respuesta esperada, interpretación de los resultados, tecnologías y esfuerzos asociados
 
+[Diseño Experimento](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%205/Dise%C3%B1oExperimento-Final.pptx?d=wfca471c6299f4d2fa43d2c6906c35256&csf=1&web=1&e=R8LdfT)
 ## 3. Se incluye el documento con la versión 3 de la estrategia de pruebas
 
 ## 4. Plan de trabajo y tablero. Se evidencia actualización del plan de trabajo y tablero en la plataforma seleccionada por el equipo (Azure DevOps, Jira, Otro)
