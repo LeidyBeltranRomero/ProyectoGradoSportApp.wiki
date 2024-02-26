@@ -15,6 +15,7 @@
 ## 4. Plan de trabajo y tablero. Se evidencia actualización del plan de trabajo y tablero en la plataforma seleccionada por el equipo (Azure DevOps, Jira, Otro)
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8)
 ## 5. Se entrega video con evidencias
+[Video presentacion](https://uniandes.voicethread.com/share/27129420/)
 
 
 
