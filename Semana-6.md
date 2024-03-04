@@ -19,3 +19,4 @@ Reglas para bloqueo de usuario
 #  4. Plan de trabajo y tablero
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8)
 #  5. Video con evidencias
+[Video](https://uniandes.voicethread.com/share/27273998/)
