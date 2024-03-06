@@ -4,7 +4,7 @@
 #  2. Resultados finales de experimentación
 [Repositorio Git](https://github.com/oasanchez2/SportAppExp)
 #  3. Documento de arquitectura ajustado
-[Arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/ssa_lozanolo_uniandes_edu_co/EZG4zT0Cj_RKnCyOYswaNrgBapgRqsg_8tjNmFgkKAmnlQ?email=lt.beltranr1%40uniandes.edu.co&e=SymrSf)
+[Arquitectura](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%206/Modelo_Dise%C3%B1o_Arquitectura_guia.pptx?d=w3dcdb8918f024af49c2c8e62cc1a36b8&csf=1&web=1&e=v8zttC)
 #  4. Versión inicial del plan de trabajo Proyecto Final 2
    - Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2 
    - Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II  (10 puntos)
