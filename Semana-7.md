@@ -1,8 +1,8 @@
 #  1. Versión final del prototipo web/movil
 [Prototipo web/movil](https://www.figma.com/file/eEimv10pEFRMT7Xztore2B/Web%2Fm%C3%B3vil?type=design&node-id=0%3A1&mode=design&t=kAHLhaBvoByH7l4U-1)
 #  2. Resultados finales de experimentación
-[Repositorio Avance](https://github.com/oasanchez2/SportAppExp)
-[Repositorio Despliegue](https://github.com/oasanchez2/SportAppExp2)
+- [Repositorio Avance](https://github.com/oasanchez2/SportAppExp)
+- [Repositorio Despliegue](https://github.com/oasanchez2/SportAppExp2)
 #  3. Documento de arquitectura ajustado
 [Arquitectura](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%207/Modelo_Dise%C3%B1o_Arquitectura.pptx?d=waf3edcdde5b34648ac3f20cc33c51cd9&csf=1&web=1&e=SfdMaZ)
 #  4. Versión inicial del plan de trabajo Proyecto Final 2
