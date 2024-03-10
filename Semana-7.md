@@ -8,6 +8,7 @@
 #  4. Versión inicial del plan de trabajo Proyecto Final 2
    - Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2 
    - Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II  (10 puntos)
+   - [Plan de trabajo Jira](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog)
 #  5. Plan de trabajo y tablero
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8)
 #  6. Video con evidencias
