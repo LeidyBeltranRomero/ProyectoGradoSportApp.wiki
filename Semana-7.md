@@ -9,6 +9,7 @@
    - Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto Final 2 
    - Versión inicial del detalle de historias de usuario (funcional y arquitectura) refinadas para el Sprint 1 del Proyecto II  (10 puntos)
    - [Plan de trabajo Jira](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog)
+   - [Conclusiones del Experimento](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%207/[ResultadoExperimento_Grupo12.pptx](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%207/ResultadoExperimento_Grupo12.pptx?d=w50696b5e92504ce5be7cc00b9f3b11f3&csf=1&web=1&e=P6Lbte)?d=w50696b5e92504ce5be7cc00b9f3b11f3&csf=1&web=1&e=P6Lbte)
 #  5. Plan de trabajo y tablero
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8)
 #  6. Video con evidencias
