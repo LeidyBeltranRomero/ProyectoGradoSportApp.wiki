@@ -12,4 +12,5 @@
    - [Plan de trabajo Jira](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog)
 #  5. Plan de trabajo y tablero
 [Tablero Grupo 12](https://github.com/users/LeidyBeltranRomero/projects/8)
-#  6. Video con evidencias
+#  6. Vídeo con evidencias
+[Video](https://uniandes.voicethread.com/myvoice/thread/27352710)
