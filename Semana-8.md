@@ -6,7 +6,7 @@
 
 ## 3. Presentación del prototipo web/móvil final
    - Se incluyen el prototipo final 
-      [Web](https://www.figma.com/file/eEimv10pEFRMT7Xztore2B/Web%2Fm%C3%B3vil?type=design&node-id=43-2&mode=design&t=d0loWfaERJPxokMR-0)
+      [Web](https://www.figma.com/file/eEimv10pEFRMT7Xztore2B/Web%2Fm%C3%B3vil?type=design&node-id=373-465&mode=design&t=k25MNlXmkSgF0LPo-0)
       [Movil](https://www.figma.com/file/eEimv10pEFRMT7Xztore2B/Web%2Fm%C3%B3vil?type=design&node-id=0-1&mode=design&t=d0loWfaERJPxokMR-0)
    - Se incluye la documentación técnica
       [Documento Tecnico](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Documento%20Tecnico%20Final.docx?d=w6b3b7ba766434de9b47ffb47c21c024d&csf=1&web=1&e=rEB7dI)
