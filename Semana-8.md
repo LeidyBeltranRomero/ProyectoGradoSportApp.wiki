@@ -14,7 +14,7 @@
      [Guia de usuario](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/[Mockups_Movil_web.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Mockups_Movil_web.docx?d=wbf589bc79b0e43399b389fe08a3c6178&csf=1&web=1&e=CktS1c)?d=wbf589bc79b0e43399b389fe08a3c6178&csf=1&web=1&e=CktS1c)
 
 ## 4. Documento de lecciones aprendidas Proyecto I
-   - [Lecciones Aprendidas](https://uniandes-my.sharepoint.com/personal/ssa_lozanolo_uniandes_edu_co/_layouts/15/onedrive.aspx?FolderCTID=0x0120001CEC8ACA11B25A48A835BF4D2AE855F7&id=%2Fpersonal%2Fssa%5Flozanolo%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%201%2FSemana%208%2FRetrospectivo%20Grupo12%2Epdf&parent=%2Fpersonal%2Fssa%5Flozanolo%5Funiandes%5Fedu%5Fco%2FDocuments%2FProyecto%201%2FSemana%208) 
+   - [Lecciones Aprendidas](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Lecciones%20Aprendidas.pptx?d=w174f91b07592435d95206a46f147ad1d&csf=1&web=1&e=djDuU4) 
 ## 5. Plan de trabajo y tablero cerrados  
    - [Tablero](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 
