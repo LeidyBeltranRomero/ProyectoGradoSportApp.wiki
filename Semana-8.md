@@ -19,3 +19,4 @@
    - [Tablero](https://github.com/users/LeidyBeltranRomero/projects/8/views/1)
 
 ## 6. Video con evidencias
+[Video](https://uniandes.voicethread.com/share/27556061/)
