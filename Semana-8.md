@@ -9,7 +9,7 @@
       [Web](https://www.figma.com/file/eEimv10pEFRMT7Xztore2B/Web%2Fm%C3%B3vil?type=design&node-id=275-588&mode=design&t=yDKlrTGcAckpdwvA-0)
       [Movil](https://www.figma.com/file/eEimv10pEFRMT7Xztore2B/Web%2Fm%C3%B3vil?type=design&node-id=0-1&mode=design&t=d0loWfaERJPxokMR-0)
    - Se incluye la documentación técnica
-      [Documento Tecnico](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Documento%20Tecnico%20Final.docx?d=w6b3b7ba766434de9b47ffb47c21c024d&csf=1&web=1&e=rEB7dI)
+      [Documento Tecnico](https://uniandes-my.sharepoint.com/:w:/g/personal/ssa_lozanolo_uniandes_edu_co/EfNM6cgQ4BZMiUg9EVIWskoBOxtfw3thVRmOgAZfXTCeeg?e=FdsCLJ)
    - Se incluye la guía de usuario
      [Guia de usuario](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/[Mockups_Movil_web.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Mockups_Movil_web.docx?d=wbf589bc79b0e43399b389fe08a3c6178&csf=1&web=1&e=CktS1c)?d=wbf589bc79b0e43399b389fe08a3c6178&csf=1&web=1&e=CktS1c)
 
