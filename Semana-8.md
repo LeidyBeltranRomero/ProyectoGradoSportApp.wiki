@@ -11,7 +11,7 @@
    - Se incluye la documentación técnica
       [Documento Tecnico](https://uniandes-my.sharepoint.com/:w:/g/personal/ssa_lozanolo_uniandes_edu_co/EfNM6cgQ4BZMiUg9EVIWskoBOxtfw3thVRmOgAZfXTCeeg?e=FdsCLJ)
    - Se incluye la guía de usuario
-     [Guia de usuario](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/[Mockups_Movil_web.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Mockups_Movil_web.docx?d=wbf589bc79b0e43399b389fe08a3c6178&csf=1&web=1&e=CktS1c)?d=wbf589bc79b0e43399b389fe08a3c6178&csf=1&web=1&e=CktS1c)
+     [Guia de usuario](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Gu%C3%ADa%20de%20usuario%20del%20prototipo.pptx?d=w826a1959afba44e5a9369008f5abecb9&csf=1&web=1&e=XUAErb)
 
 ## 4. Documento de lecciones aprendidas Proyecto I
    - [Lecciones Aprendidas](https://uniandes-my.sharepoint.com/:p:/r/personal/ssa_lozanolo_uniandes_edu_co/Documents/Proyecto%201/Semana%208/Lecciones%20Aprendidas.pptx?d=w174f91b07592435d95206a46f147ad1d&csf=1&web=1&e=djDuU4) 
